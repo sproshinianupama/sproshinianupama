@@ -173,11 +173,17 @@ A personal portfolio showcasing my technical capabilities, development journey, 
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sproshinianupama&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sproshinianupama&theme=tokyo-night&hide_border=true"
+    alt="Anupama's GitHub Contribution Activity"
+    width="100%"
+  />
 </p>
+
 
 ## 🐍 Contribution Snake
 
